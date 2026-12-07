@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/shinjaehyun20/ai-workflow-kits/core/task-envelope.schema.json",
+  "title": "TaskEnvelope",
+  "type": "object",
+  "required": [
+    "task_id",
+    "goal",
+    "tier",
+    "runtime",
+    "scope_in",
+    "expected_evidence",
+    "status"
+  ],
+  "properties": {
+    "task_id": {
+      "type": "string"
+    },
+    "goal": {
+      "type": "string"
+    },
+    "action_unit": {
+      "type": "object",
+      "properties": {
+        "verb": {
+          "type": "string"
+        },
+        "object": {
+          "type": "string"
+        },
+        "owner": {
+          "type": "string"
+        },
+        "completion_criteria": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "verifier": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "tier": {
+      "type": "string",
+      "enum": ["simple", "medium", "complex", "creative"]
+    },
+    "runtime": {
+      "type": "string"
+    },
+    "loop_type": {
+      "type": "string",
+      "enum": [
+        "one_shot",
+        "bounded_loop",
+        "repair_loop",
+        "watch_loop",
+        "fanout_loop",
+        "human_approval_loop"
+      ]
+    },
+    "runtime_strategy": {
+      "type": "object",
+      "properties": {
+        "primary_runtime": {
+          "type": "string"
+        },
+        "fallback_runtime": {
+          "type": "string"
+        },
+        "execution_mode": {
+          "type": "string",
+          "enum": ["local", "remote", "hybrid", "manual_handoff"]
+        },
+        "subagent_policy": {
+          "type": "string",
+          "enum": ["none", "explicit_only", "auto_when_supported"]
+        },
+        "evidence_owner": {
+          "type": "string"
+        }
+      }
+    },
+    "knowledge_format_strategy": {
+      "type": "object",
+      "properties": {
+        "capture_format": {
+          "type": "string",
+          "enum": ["markdown", "json", "yaml", "artifact_bundle"]
+        },
+        "registry_target": {
+          "type": "string"
+        },
+        "reuse_policy": {
+          "type": "string"
+        },
+        "promotion_rule": {
+          "type": "string"
+        },
+        "signal_tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "branch_id": {
+      "type": "string"
+    },
+    "skill_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "scope_in": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "scope_out": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "expected_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "learned_pattern": {
+      "type": "object",
+      "properties": {
+        "winning_pattern": {
+          "type": "string"
+        },
+        "reuse_preconditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "escalation_trigger": {
+          "type": "string"
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "stop_rule": {
+      "type": "object",
+      "properties": {
+        "failure_signature": {
+          "type": "string"
+        },
+        "method_to_avoid": {
+          "type": "string"
+        },
+        "changed_next_attempt": {
+          "type": "string"
+        },
+        "verifier_to_rerun": {
+          "type": "string"
+        }
+      }
+    },
+    "model_profile": {
+      "type": "string"
+    },
+    "reasoning_level": {
+      "type": "string"
+    },
+    "temperature": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["planned", "active", "blocked", "done", "failed"]
+    }
+  }
+}

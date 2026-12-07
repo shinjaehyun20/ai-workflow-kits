@@ -1,0 +1,37 @@
+id: keepworking
+name: Keepworking
+description: Evidence-first long-running AI workflow loop.
+category: orchestration
+status: active
+runtimes:
+  codex:
+    supported: true
+    status: active
+    path: codex/
+  claude:
+    supported: true
+    status: active
+    path: claude/
+  gemini:
+    supported: true
+    status: draft
+    path: gemini/
+  copilot:
+    supported: true
+    status: draft
+    path: copilot/
+artifacts:
+  - skill
+  - agent
+  - prompt
+  - instruction
+  - hook
+  - example
+  - guide
+evidence_required:
+  - file_paths
+  - logs_or_tests
+  - completion_criteria
+  - verifier_output
+  - unresolved_risks
+  - completion_status

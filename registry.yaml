@@ -1,0 +1,259 @@
+version: 1
+updated_at: "2026-06-11"
+packages:
+  - id: package-authoring
+    name: Package Authoring
+    description: Meta workflow for adding public-safe workflow packages, runtime packs, and artifacts.
+    category: governance
+    status: active
+    path: packages/package-authoring
+    runtimes:
+      codex:
+        status: active
+        path: packages/package-authoring/codex
+      claude:
+        status: draft
+        path: packages/package-authoring/claude
+      gemini:
+        status: stub
+        path: packages/package-authoring/gemini
+      copilot:
+        status: stub
+        path: packages/package-authoring/copilot
+    artifacts:
+      - skill
+      - agent
+      - prompt
+      - instruction
+      - plugin
+      - example
+  - id: keepworking
+    name: Keepworking
+    description: Evidence-first long-running AI workflow loop.
+    category: orchestration
+    status: active
+    path: packages/keepworking
+    runtimes:
+      codex:
+        status: active
+        path: packages/keepworking/codex
+      claude:
+        status: active
+        path: packages/keepworking/claude
+      gemini:
+        status: draft
+        path: packages/keepworking/gemini
+      copilot:
+        status: draft
+        path: packages/keepworking/copilot
+    artifacts:
+      - skill
+      - agent
+      - prompt
+      - hook
+      - instruction
+      - example
+      - guide
+  - id: daily-log
+    name: Daily Log
+    description: Shared daily journaling across multiple AI runtimes with an append-only section contract.
+    category: logging
+    status: active
+    path: packages/daily-log
+    runtimes:
+      codex:
+        status: active
+        path: packages/daily-log/codex
+      claude:
+        status: active
+        path: packages/daily-log/claude
+      gemini:
+        status: draft
+        path: packages/daily-log/gemini
+      copilot:
+        status: draft
+        path: packages/daily-log/copilot
+    artifacts:
+      - skill
+      - command
+      - prompt
+      - instruction
+      - contract
+      - guide
+      - example
+  - id: daily-work-log
+    name: Daily Work Log
+    description: Runtime-neutral evidence-backed work records for later weekly reporting.
+    category: work-records
+    status: active
+    path: packages/daily-work-log
+    runtimes:
+      codex:
+        status: active
+        path: packages/daily-work-log/codex
+      claude:
+        status: draft
+        path: packages/daily-work-log/claude
+      gemini:
+        status: draft
+        path: packages/daily-work-log/gemini
+      copilot:
+        status: draft
+        path: packages/daily-work-log/copilot
+    artifacts:
+      - contract
+      - skill
+      - prompt
+      - instruction
+      - example
+  - id: weekly-report-evidence
+    name: Evidence-Backed Weekly Report
+    description: Reconcile daily work logs, a prior plan, and supplementary evidence into a weekly report.
+    category: status-reporting
+    status: active
+    path: packages/weekly-report-evidence
+    runtimes:
+      codex:
+        status: active
+        path: packages/weekly-report-evidence/codex
+      claude:
+        status: draft
+        path: packages/weekly-report-evidence/claude
+      gemini:
+        status: draft
+        path: packages/weekly-report-evidence/gemini
+      copilot:
+        status: draft
+        path: packages/weekly-report-evidence/copilot
+    artifacts:
+      - contract
+      - skill
+      - prompt
+      - instruction
+      - example
+  - id: github-publication-bundle
+    name: GitHub Publication Bundle
+    description: Public release workflow for user-authored workflow packages.
+    category: governance
+    status: active
+    path: packages/github-publication-bundle
+    runtimes:
+      codex:
+        status: active
+        path: packages/github-publication-bundle/codex
+      claude:
+        status: active
+        path: packages/github-publication-bundle/claude
+      gemini:
+        status: draft
+        path: packages/github-publication-bundle/gemini
+      copilot:
+        status: active
+        path: packages/github-publication-bundle/copilot
+    artifacts:
+      - skill
+      - command
+      - prompt
+      - instruction
+      - example
+      - guide
+  - id: pet-companion
+    name: Pet Companion
+    description: Cross-runtime companion workflow with a shared state contract and external viewer.
+    category: integration
+    status: experimental
+    path: packages/pet-companion
+    runtimes:
+      codex:
+        status: active
+        path: packages/pet-companion/codex
+      claude:
+        status: draft
+        path: packages/pet-companion/claude
+      gemini:
+        status: planned
+        path: packages/pet-companion/gemini
+      copilot:
+        status: draft
+        path: packages/pet-companion/copilot
+    artifacts:
+      - skill
+      - agent
+      - instruction
+      - plugin
+      - example
+      - guide
+      - schema
+  - id: teamwork-preview
+    name: Teamwork Preview
+    description: Goal lock, grill-me review, and launch-packet workflow for safe multi-agent delegation.
+    category: orchestration
+    status: active
+    path: packages/teamwork-preview
+    runtimes:
+      codex:
+        status: active
+        path: packages/teamwork-preview/codex
+      claude:
+        status: draft
+        path: packages/teamwork-preview/claude
+      gemini:
+        status: draft
+        path: packages/teamwork-preview/gemini
+      copilot:
+        status: draft
+        path: packages/teamwork-preview/copilot
+    artifacts:
+      - skill
+      - command
+      - prompt
+      - instruction
+      - example
+      - guide
+  - id: agent-team-ops
+    name: Agent Team Ops
+    description: Stand up and operate a persistent multi-agent Claude Code team with remote control, a shared tool stack, and conflict-safe fan-in.
+    category: orchestration
+    status: experimental
+    path: packages/agent-team-ops
+    runtimes:
+      claude:
+        status: draft
+        path: packages/agent-team-ops/claude
+      codex:
+        status: draft
+        path: packages/agent-team-ops/codex
+      gemini:
+        status: draft
+        path: packages/agent-team-ops/gemini
+      copilot:
+        status: draft
+        path: packages/agent-team-ops/copilot
+    artifacts:
+      - skill
+      - command
+      - agent
+      - prompt
+      - instruction
+      - example
+      - guide
+  - id: design-spec-review
+    name: Design Spec Review
+    description: Compare a Figma design against its source screen-spec and produce a designer-facing confirm/fix request report.
+    category: design
+    status: active
+    path: packages/design-spec-review
+    runtimes:
+      claude:
+        status: active
+        path: packages/design-spec-review/claude
+      codex:
+        status: planned
+      gemini:
+        status: planned
+      copilot:
+        status: planned
+    artifacts:
+      - skill
+      - guide
+      - example
